@@ -1,4 +1,4 @@
--- Sample data (made-up names)
+-- Sample data 
 USE hospital_db;
 
 INSERT INTO department (dept_name, floor_no) VALUES
