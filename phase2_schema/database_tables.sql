@@ -1,4 +1,10 @@
--- Tables, constraints and ALTER TABLE
+-- Database, Tables, constraints and ALTER TABLE
+
+DROP DATABASE IF EXISTS hospital_db;
+CREATE DATABASE hospital_db;
+
+
+
 USE hospital_db;
 
 CREATE TABLE department (
